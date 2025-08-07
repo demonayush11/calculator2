@@ -1,0 +1,19 @@
+.buttonContainer{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    text-align: center;
+}
+.button{
+    background-color: #f0f0f0; /* Use a light gray for background */
+  border: 2px solid #ccc; /* Light gray border */
+  color: black; /* Text color */
+  padding: 10px 20px;
+  font-family: Arial, sans-serif;
+  cursor: pointer;
+  border-radius: 4px; /* Optional: rounded corners */
+   width: 45px;
+    height: 45px;
+    margin: 3px;
+    
+}
